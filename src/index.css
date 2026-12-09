@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; -webkit-tap-highlight-color: transparent; }
+html, body { background: #0E0F11; color: #F4F5F2; font-family: Barlow, system-ui, sans-serif; overscroll-behavior: none; }
+body { min-height: 100dvh; padding-top: env(safe-area-inset-top); }
+button { touch-action: manipulation; }
+.tabular { font-variant-numeric: tabular-nums; }
+.safe-b { padding-bottom: max(env(safe-area-inset-bottom), 0.75rem); }
+.court-lines {
+  background-image:
+    linear-gradient(to right, rgba(212,255,58,.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212,255,58,.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+@keyframes sheet-in { from { transform: translateY(24px); opacity: 0 } to { transform: none; opacity: 1 } }
+.sheet-in { animation: sheet-in 180ms ease-out; }
